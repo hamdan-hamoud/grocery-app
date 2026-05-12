@@ -1,0 +1,376 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Tahoma, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.header {
+  max-width: 1500px;
+  margin: 0 auto 20px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0 0 8px 0;
+  font-size: 34px;
+}
+
+.header p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.download-button {
+  border: none;
+  background: #111827;
+  color: white;
+  padding: 14px 24px;
+  font-weight: bold;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.download-button:hover {
+  background: #374151;
+}
+
+.message {
+  max-width: 1500px;
+  margin: 0 auto 18px auto;
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 12px 16px;
+  border-radius: 14px;
+  font-weight: bold;
+}
+
+.add-card {
+  max-width: 1500px;
+  margin: 0 auto 20px auto;
+  background: white;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.add-card h2 {
+  margin-top: 0;
+}
+
+.add-row {
+  display: grid;
+  grid-template-columns: 1fr 220px 120px;
+  gap: 12px;
+}
+
+input, select {
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 15px;
+  background: white;
+}
+
+.add-row button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.layout {
+  max-width: 1500px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.6fr 0.9fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.main-list, .shopping-card {
+  background: white;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.section-title h2 {
+  margin: 0;
+}
+
+.section-title input {
+  max-width: 260px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.category-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 14px;
+}
+
+.category-card h3 {
+  margin: 0 0 12px 0;
+  background: #111827;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.item-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: 1fr 95px 74px;
+  gap: 8px;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  background: white;
+  padding: 8px;
+  border-radius: 12px;
+}
+
+.item-row span {
+  font-weight: bold;
+}
+
+.item-row input {
+  padding: 8px;
+}
+
+.item-row button {
+  border: none;
+  background: #111827;
+  color: white;
+  border-radius: 10px;
+  padding: 9px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.item-row.selected {
+  background: #dcfce7;
+  border-color: #86efac;
+}
+
+.item-row.selected button {
+  background: #166534;
+}
+
+.shopping-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.shopping-header h2 {
+  margin-top: 0;
+}
+
+.shopping-header span {
+  background: #f3f4f6;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+.pdf-sheet {
+  background: white;
+  padding: 18px;
+  border-radius: 16px;
+}
+
+.pdf-sheet h1 {
+  text-align: center;
+  margin: 0 0 20px 0;
+}
+
+.empty {
+  color: #6b7280;
+}
+
+.shopping-group {
+  margin-top: 18px;
+}
+
+.shopping-group h3 {
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+
+.shopping-item {
+  display: grid;
+  grid-template-columns: 1fr 120px 60px;
+  gap: 8px;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  border-radius: 14px;
+  margin-bottom: 8px;
+}
+
+.shopping-item button {
+  border: none;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+@media (max-width: 1100px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .page {
+    padding: 12px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .add-row {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .section-title input {
+    max-width: none;
+  }
+
+  .item-row {
+    grid-template-columns: 1fr;
+  }
+
+  .shopping-item {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Compact hidden PDF sheet: small, readable, one-page cheat note */
+.pdf-hidden-wrapper {
+  position: fixed;
+  left: -99999px;
+  top: 0;
+  width: 794px;
+  background: white;
+}
+
+.compact-pdf-sheet {
+  width: 794px;
+  min-height: 1123px;
+  background: white;
+  color: #111827;
+  padding: 24px;
+  font-family: Arial, Tahoma, sans-serif;
+  direction: rtl;
+}
+
+.compact-pdf-sheet h1 {
+  margin: 0 0 14px 0;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.compact-category {
+  break-inside: avoid;
+  margin-bottom: 12px;
+}
+
+.compact-category h2 {
+  margin: 0 0 6px 0;
+  padding: 5px 8px;
+  background: #111827;
+  color: white;
+  border-radius: 6px;
+  font-size: 17px;
+  line-height: 1.2;
+}
+
+.compact-items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px 8px;
+}
+
+.compact-item {
+  display: grid;
+  grid-template-columns: 1fr 42px;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 4px 6px;
+  min-height: 26px;
+  font-size: 14px;
+  line-height: 1.1;
+}
+
+.compact-name {
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compact-amount {
+  text-align: center;
+  font-weight: 800;
+  border-right: 1px solid #e5e7eb;
+  padding-right: 5px;
+}
